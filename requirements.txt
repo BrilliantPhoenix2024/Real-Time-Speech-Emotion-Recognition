@@ -1,0 +1,4 @@
+# Phase 00 development environment
+-e .
+pytest==8.4.2
+ruff==0.14.10

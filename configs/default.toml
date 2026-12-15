@@ -1,0 +1,13 @@
+seed = 42
+classes = ["angry", "happy", "sad", "neutral"]
+
+[audio]
+sample_rate_hz = 16000
+channels = 1
+window_seconds = 4
+hop_seconds = 2
+fft_size = 512
+frame_ms = 25
+frame_hop_ms = 10
+mfcc_count = 40
+mel_bands = 64
