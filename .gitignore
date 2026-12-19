@@ -48,3 +48,17 @@ private/
 *.pb
 *.npy
 *.npz
+!/data/README.md
+*.part
+*.crdownload
+*.download
+*.tmp
+*.aac
+*.opus
+*.wma
+*.aiff
+*.rar
+*.gz
+*.p12
+*.jks
+.netrc

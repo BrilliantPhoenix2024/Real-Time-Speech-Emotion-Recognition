@@ -1,6 +1,8 @@
 # Implementation roadmap
 
-Phase 00 is complete and approved. All later phases are pending.
+Phase 00 is complete and approved. Phase 01 is complete and approved. Both audits passed with documented flags. See the [validation report](docs/data-validation.md) for the duplicate pair and format exceptions. TESS remains external only. Phase 02 and later phases have not started.
+
+Before freezing speaker-independent partitions in Phase 02, decide and document how to handle the duplicate RAVDESS pair from actor 07. Keep both original files intact.
 
 | Phase | Deliverable |
 | --- | --- |

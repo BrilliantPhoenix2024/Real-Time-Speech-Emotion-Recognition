@@ -4,7 +4,18 @@ University of Messina · Machine Learning for Multimedia Applications · Prof. S
 
 The approved project aims to estimate angry, happy, sad and neutral vocal expressions from short speech windows. The planned local Streamlit dashboard will accept files and microphone recordings, display waveforms, spectrograms, class scores and timelines, and abstain when confidence is low.
 
-**Phase 00** provides a configuration validator and development tools. Audio inference, training and the dashboard are pending. No dataset counts or performance results have been established.
+**Phase 01** adds original-audio acquisition and integrity checks. Audio inference, training and the dashboard are pending.
+
+## Dataset validation
+
+After setup, run the following from the repository root.
+
+```powershell
+.\.venv\Scripts\python.exe scripts/download_datasets.py
+.\.venv\Scripts\python.exe scripts/validate_datasets.py
+```
+
+See the [data guide](data/README.md) for sources, rights, checksums and recovery and the [audit report](docs/data-validation.md) for measured results. RAVDESS and external-only TESS remain separate. No partitions have been created.
 
 ## Quick start
 
@@ -27,7 +38,7 @@ The command prints the validated settings as JSON. Invalid settings produce an e
 .\.venv\Scripts\python.exe -m pip check
 ```
 
-GitHub Actions runs these checks and the CLI on Ubuntu with Python 3.13. No audio or training is required. Phase 00 uses the standard library at runtime and pins direct development and build tools. Transitive dependencies are not locked. Verify wheel support before adding NumPy, Pandas, SciPy, Librosa, SoundFile, Matplotlib, scikit-learn, TensorFlow/Keras and Streamlit in their respective phases.
+GitHub Actions runs these checks and the CLI on Ubuntu with Python 3.13. No audio or training is required. Phase 01 pins NumPy and SoundFile in pyproject.toml and their supporting dependencies in requirements.txt. Tests use synthetic audio. Install later analysis and modeling dependencies only in their respective phases.
 
 ## Repository guide
 

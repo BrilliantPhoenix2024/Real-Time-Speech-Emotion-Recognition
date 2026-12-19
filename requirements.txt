@@ -1,4 +1,7 @@
-# Phase 00 development environment
+# Phase 01 development environment
 -e .
 pytest==8.4.2
 ruff==0.14.10
+cffi==2.1.1
+pycparser==3.12
+typing-extensions==4.16.0
