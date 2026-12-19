@@ -1,7 +1,15 @@
-# Phase 01 development environment
+# Phase 02 development environment
 -e .
 pytest==8.4.2
 ruff==0.14.10
 cffi==2.1.1
 pycparser==3.12
 typing-extensions==4.16.0
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.69.1
+kiwisolver==1.5.1
+pillow==13.0.0
+pyparsing==3.3.4
+python-dateutil==4.0.0
+tzdata==2026.6

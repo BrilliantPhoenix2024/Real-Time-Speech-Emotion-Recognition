@@ -1,8 +1,8 @@
 # Implementation roadmap
 
-Phase 00 is complete and approved. Phase 01 is complete and approved. Both audits passed with documented flags. See the [validation report](docs/data-validation.md) for the duplicate pair and format exceptions. TESS remains external only. Phase 02 and later phases have not started.
+Phase 00 is complete and approved. Phase 01 is complete and approved. Both audits passed with documented flags. See the [validation report](docs/data-validation.md) for the duplicate pair and format exceptions. TESS remains external only. Phase 02 is complete and approved, including the verified speaker representation amendment. See the [training EDA report](docs/eda-report.md) and [frozen speaker assignment](configs/partitions.lock.json). Phase 03 and later phases have not started.
 
-Before freezing speaker-independent partitions in Phase 02, decide and document how to handle the duplicate RAVDESS pair from actor 07. Keep both original files intact.
+Policy v1 retains the lexicographically first actor 07 duplicate (repetition 01) for all modeling and evaluation. Exclude repetition 02 from eligibility before assigning speakers. Preserve both originals and the Phase 01 manifest.
 
 | Phase | Deliverable |
 | --- | --- |

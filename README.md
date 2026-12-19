@@ -15,7 +15,20 @@ After setup, run the following from the repository root.
 .\.venv\Scripts\python.exe scripts/validate_datasets.py
 ```
 
-See the [data guide](data/README.md) for sources, rights, checksums and recovery and the [audit report](docs/data-validation.md) for measured results. RAVDESS and external-only TESS remain separate. No partitions have been created.
+See the [data guide](data/README.md) for sources, rights, checksums and recovery and the [audit report](docs/data-validation.md) for measured results. RAVDESS and external-only TESS remain separate. Phase 02 uses a separate eligibility list and frozen speaker groups.
+
+## Phase 02 reproduction
+
+After setup and dataset validation, run from the project root.
+
+```powershell
+.\.venv\Scripts\python.exe scripts/create_partitions.py
+.\.venv\Scripts\python.exe scripts/run_eda.py
+```
+
+The first command verifies the approved archives, manifests, audit and retained RAVDESS files. It reconstructs five local CSVs in `data/manifests` and checks them against [the frozen assignment](configs/partitions.lock.json). The active assignment is the one-time speaker representation amendment. The original assignment is preserved in [the historical lock](configs/partitions.v1.lock.json). Use only revised manifests and EDA for ongoing work. The EDA report documents the earlier exposure of two validation actors. Rerun to check byte stability. Stop for review on a mismatch, including changed TESS ZIP packaging. Never replace the lock to bypass a mismatch.
+
+The second command verifies the frozen manifests and reads training audio only. Find the partition summary, training summary and 11 local figures in `artifacts/eda`. See the [EDA report](docs/eda-report.md) for methods, results and limitations. Keep recording-derived figures local. CI uses synthetic fixtures.
 
 ## Quick start
 
@@ -38,7 +51,7 @@ The command prints the validated settings as JSON. Invalid settings produce an e
 .\.venv\Scripts\python.exe -m pip check
 ```
 
-GitHub Actions runs these checks and the CLI on Ubuntu with Python 3.13. No audio or training is required. Phase 01 pins NumPy and SoundFile in pyproject.toml and their supporting dependencies in requirements.txt. Tests use synthetic audio. Install later analysis and modeling dependencies only in their respective phases.
+GitHub Actions runs these checks and the CLI on Ubuntu with Python 3.13. No audio or training is required. Phase 02 pins NumPy, SoundFile and Matplotlib in pyproject.toml and their supporting dependencies in requirements.txt. Tests use synthetic audio. Install later analysis and modeling dependencies only in their respective phases.
 
 ## Repository guide
 

@@ -1,0 +1,86 @@
+{
+  "algorithm": "sha256-rank-v1",
+  "classes": {
+    "test": {
+      "angry": 32,
+      "happy": 31,
+      "neutral": 16,
+      "sad": 32
+    },
+    "train": {
+      "angry": 128,
+      "happy": 128,
+      "neutral": 64,
+      "sad": 128
+    },
+    "validation": {
+      "angry": 32,
+      "happy": 32,
+      "neutral": 16,
+      "sad": 32
+    }
+  },
+  "config_sha256": "d6d2adf341364fa26c807d9e58e1d46e1ec385b0af3eb8c08ec2559e01cd3315",
+  "counts": {
+    "test": 111,
+    "train": 448,
+    "validation": 112
+  },
+  "duplicate": {
+    "decoded_sha256": "dcb5577afef6432a21eefeb4d9294aea21e2841d1996d524bcb2cf9a8c4b976c",
+    "excluded": "ravdess:03-01-03-01-02-02-07",
+    "group": "actor07-happy-01",
+    "policy": "first-id-v1",
+    "reason": "Identical publisher bytes and decoded samples",
+    "representative": "ravdess:03-01-03-01-02-01-07",
+    "sha256": "ad066a1993793b79c21a8c77e6d4b7dc67dd7d9053efa77e1844491e3681071c"
+  },
+  "hashes": {
+    "duplicate_exclusions": "e2523949e01ef6c12fb44c4679b9c98253adf69b11cbb4c537472c9608440c8b",
+    "modeling_eligible": "adab0499c4a587088a32f09468edb0a81d8d6a658cb8eb1d04fb26920cd47130",
+    "test": "5a8cdc83186895055022f5450dc36a037ade7a4f09b459935791ddae69bd92be",
+    "train": "3fda23e3eda267404e272de645d3cbc25fa350b2e2387d732f909cbe17b0d74d",
+    "validation": "919a551c12a650fc1d1720647b8f62227e510c1f360099ac3cfba8266104610d"
+  },
+  "pairwise_overlap": {
+    "decoded_sha256": 0,
+    "recording_id": 0,
+    "sha256": 0,
+    "speaker_id": 0
+  },
+  "policy": "first-id-v1",
+  "seed": 42,
+  "source_sha256": "0597b623f51d888cc1bd121d61db453a6bebc2d1ead4896132706ddcd45bc792",
+  "speakers": {
+    "test": [
+      "ravdess:07",
+      "ravdess:08",
+      "ravdess:15",
+      "ravdess:19"
+    ],
+    "train": [
+      "ravdess:01",
+      "ravdess:02",
+      "ravdess:03",
+      "ravdess:04",
+      "ravdess:05",
+      "ravdess:06",
+      "ravdess:09",
+      "ravdess:10",
+      "ravdess:12",
+      "ravdess:14",
+      "ravdess:16",
+      "ravdess:18",
+      "ravdess:20",
+      "ravdess:21",
+      "ravdess:22",
+      "ravdess:24"
+    ],
+    "validation": [
+      "ravdess:11",
+      "ravdess:13",
+      "ravdess:17",
+      "ravdess:23"
+    ]
+  }
+}
