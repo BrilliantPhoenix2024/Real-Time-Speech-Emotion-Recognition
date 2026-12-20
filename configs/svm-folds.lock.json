@@ -1,0 +1,32 @@
+{
+  "algorithm": "seed42-sha256-publisher-category-v1",
+  "config_sha256": "0597ea382063f224f4603e79f89a43dedee777d1925a5a328f48564fedcbde19",
+  "schema": 1,
+  "scoring_speakers": [
+    [
+      "ravdess:06",
+      "ravdess:09",
+      "ravdess:10",
+      "ravdess:21"
+    ],
+    [
+      "ravdess:01",
+      "ravdess:03",
+      "ravdess:16",
+      "ravdess:24"
+    ],
+    [
+      "ravdess:05",
+      "ravdess:11",
+      "ravdess:18",
+      "ravdess:20"
+    ],
+    [
+      "ravdess:04",
+      "ravdess:12",
+      "ravdess:22",
+      "ravdess:23"
+    ]
+  ],
+  "seed": 42
+}

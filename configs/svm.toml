@@ -1,0 +1,12 @@
+schema = 1
+seed = 42
+folds = 4
+c = [0.1, 1.0, 10.0, 100.0]
+gamma = ["scale", "0.001", "0.01", "0.1"]
+regimes = ["clean", "augmented"]
+class_weight = "none"
+sample_weight = "recording_variant_balanced_mean_one"
+scaling = "weighted_standard"
+aggregation = "mean_ovr_canonical"
+selection = "pooled_macro_f1_uar_accuracy_clean_linear_lower_c_grid_order"
+threads = 1

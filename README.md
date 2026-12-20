@@ -4,7 +4,7 @@ University of Messina · Machine Learning for Multimedia Applications · Prof. S
 
 The approved project aims to estimate angry, happy, sad and neutral vocal expressions from short speech windows. The planned local Streamlit dashboard will accept files and microphone recordings, display waveforms, spectrograms, class scores and timelines, and abstain when confidence is low.
 
-**Phase 01** adds original-audio acquisition and integrity checks. Audio inference, training and the dashboard are pending.
+**Phase 01** adds original-audio acquisition and integrity checks. Phase 04 adds a trained classical SVM baseline with separate validation results. Audio inference and the dashboard are pending.
 
 ## Dataset validation
 
@@ -42,6 +42,19 @@ Keep the existing approved archives and frozen partitions available.
 Repeat to verify cached entries. The feature manifests and numerical NPZ files
 stay local in artifacts/features. See [the preprocessing report](docs/preprocessing-report.md)
 for conventions and grouped-evaluation restrictions.
+
+## Phase 04 SVM baseline
+
+With the approved Phase 03 features present, run from the project root using the
+project interpreter.
+
+    python scripts/train_svm.py
+
+This executes the 40-candidate speaker-grouped search, selects using training
+out-of-fold macro-F1, fits the winner, evaluates separate clean validation and
+repeats the selected candidate independently. Local model and prediction outputs
+are under models/svm and artifacts/svm. For a separate experiment that preserves
+existing evidence, pass --run-id svm-reproduction. See the [SVM report](docs/svm-report.md).
 
 ## Quick start
 
