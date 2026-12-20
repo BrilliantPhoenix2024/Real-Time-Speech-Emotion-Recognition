@@ -1,0 +1,7 @@
+schema = 1
+amplitude = "preserve"
+floor = 1e-10
+gain_db = 2.0
+noise_snr_db = 20.0
+shift_ms = 50
+augmentation = "gain_noise_shift"

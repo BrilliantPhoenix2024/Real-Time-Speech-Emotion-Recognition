@@ -30,6 +30,19 @@ The first command verifies the approved archives, manifests, audit and retained 
 
 The second command verifies the frozen manifests and reads training audio only. Find the partition summary, training summary and 11 local figures in `artifacts/eda`. See the [EDA report](docs/eda-report.md) for methods, results and limitations. Keep recording-derived figures local. CI uses synthetic fixtures.
 
+## Phase 03 reproduction
+
+Run the following using the project interpreter from the repository root.
+Keep the existing approved archives and frozen partitions available.
+
+    python scripts/generate_features.py --partition train --variant clean
+    python scripts/generate_features.py --partition train --variant augmented
+    python scripts/generate_features.py --partition validation --variant clean
+
+Repeat to verify cached entries. The feature manifests and numerical NPZ files
+stay local in artifacts/features. See [the preprocessing report](docs/preprocessing-report.md)
+for conventions and grouped-evaluation restrictions.
+
 ## Quick start
 
 From the repository root in PowerShell with 64-bit Python 3.13 on PATH, run the following commands.

@@ -1,4 +1,4 @@
-# Phase 02 آ· Speaker independence and training audio
+# Phase 02 · Speaker independence and training audio
 
 The goal is to estimate transfer to unseen actors. The unit is an original performance. The analysis below uses only the 448 frozen RAVDESS training recordings. Validation and internal test contribute structural counts only. TESS remains reserved for Phase 08.
 

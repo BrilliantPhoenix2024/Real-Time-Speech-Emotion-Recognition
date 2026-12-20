@@ -1,4 +1,4 @@
-# Phase 02 development environment
+# Phase 03 development environment
 -e .
 pytest==8.4.2
 ruff==0.14.10
