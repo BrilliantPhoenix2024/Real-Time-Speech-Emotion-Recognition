@@ -56,6 +56,19 @@ repeats the selected candidate independently. Local model and prediction outputs
 are under models/svm and artifacts/svm. For a separate experiment that preserves
 existing evidence, pass --run-id svm-reproduction. See the [SVM report](docs/svm-report.md).
 
+## Phase 05 log-Mel CNN
+
+Install the Phase 05 pinned requirements in the existing Python 3.13 environment,
+then run from the project root using the approved numerical feature cache.
+
+    python scripts/train_cnn.py --run-id cnn-v1
+
+Use a fresh run ID to preserve prior evidence. The experiment uses the frozen
+outer SVM folds and a separate inner development split for early stopping.
+A selected candidate is refitted before separate clean validation. Local
+models, normalizers and training evidence are stored in models/cnn-v1 and
+artifacts/cnn-v1. See [the CNN report](docs/cnn-report.md).
+
 ## Quick start
 
 From the repository root in PowerShell with 64-bit Python 3.13 on PATH, run the following commands.

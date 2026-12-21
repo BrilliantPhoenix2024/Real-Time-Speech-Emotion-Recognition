@@ -1,0 +1,50 @@
+{
+  "config_sha256": "af98cb973bbf9bb5635ff07b2be1142b20aa3e1ab39ec8b728777660c07de673",
+  "inner": [
+    [
+      "ravdess:12",
+      "ravdess:23"
+    ],
+    [
+      "ravdess:05",
+      "ravdess:10"
+    ],
+    [
+      "ravdess:03",
+      "ravdess:22"
+    ],
+    [
+      "ravdess:06",
+      "ravdess:09"
+    ]
+  ],
+  "outer": [
+    [
+      "ravdess:06",
+      "ravdess:09",
+      "ravdess:10",
+      "ravdess:21"
+    ],
+    [
+      "ravdess:01",
+      "ravdess:03",
+      "ravdess:16",
+      "ravdess:24"
+    ],
+    [
+      "ravdess:05",
+      "ravdess:11",
+      "ravdess:18",
+      "ravdess:20"
+    ],
+    [
+      "ravdess:04",
+      "ravdess:12",
+      "ravdess:22",
+      "ravdess:23"
+    ]
+  ],
+  "outer_sha256": "f36b46a168ed45a39405e598b31120f5ef4f002f8a1fff2d434f837c7ad20bf3",
+  "schema": 1,
+  "seed": 42
+}

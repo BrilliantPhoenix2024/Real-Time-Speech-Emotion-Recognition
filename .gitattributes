@@ -1,3 +1,4 @@
 configs/partitions.lock.json text eol=lf
 configs/partitions.v1.lock.json text eol=lf
 configs/svm-folds.lock.json text eol=lf
+configs/cnn-folds.lock.json text eol=lf
